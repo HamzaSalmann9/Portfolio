@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hamza Salman | Creative Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Arial,sans-serif;
+background:#050816;
+color:#fff;
+overflow-x:hidden;
+}
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 20% 20%, rgba(0,255,255,.15), transparent 30%),
+radial-gradient(circle at 80% 40%, rgba(255,0,255,.15), transparent 30%),
+radial-gradient(circle at 50% 80%, rgba(0,150,255,.15), transparent 30%);
+animation:bgMove 12s infinite alternate ease-in-out;
+z-index:-2;
+}
+@keyframes bgMove{
+from{transform:translateY(-20px)}
+to{transform:translateY(20px)}
+}
+nav{
+position:fixed;
+top:0;width:100%;
+padding:18px;
+text-align:center;
+background:rgba(5,8,22,.7);
+backdrop-filter:blur(15px);
+z-index:1000;
+}
+nav a{
+color:white;text-decoration:none;margin:0 15px;font-weight:bold;
+transition:.3s;
+}
+nav a:hover{color:#00ffff;text-shadow:0 0 10px #00ffff}
+.container{max-width:1100px;margin:auto;padding:100px 20px 40px}
+.hero{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+.avatar{
+font-size:90px;
+animation:float 3s ease-in-out infinite;
+}
+@keyframes float{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-20px)}
+}
+.hero h1{
+font-size:4rem;
+background:linear-gradient(90deg,#00ffff,#ff00ff,#00ffff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+background-size:200%;
+animation:gradient 5s linear infinite;
+}
+@keyframes gradient{
+0%{background-position:0%}
+100%{background-position:200%}
+}
+.subtitle{margin:20px 0;color:#cbd5e1}
+.card{
+background:rgba(255,255,255,.06);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,.1);
+padding:30px;
+border-radius:25px;
+margin:30px 0;
+transition:.4s;
+opacity:0;
+transform:translateY(40px);
+animation:fadeIn .8s forwards;
+}
+.card:nth-child(2){animation-delay:.2s}
+.card:nth-child(3){animation-delay:.4s}
+.card:nth-child(4){animation-delay:.6s}
+@keyframes fadeIn{
+to{opacity:1;transform:translateY(0)}
+}
+.card:hover{
+transform:translateY(-10px) scale(1.02);
+box-shadow:0 0 35px rgba(0,255,255,.25);
+}
+.skills{display:flex;flex-wrap:wrap;gap:12px}
+.skill{
+padding:12px 18px;
+border-radius:30px;
+background:linear-gradient(45deg,#00ffff33,#ff00ff33);
+transition:.3s;
+}
+.skill:hover{
+transform:scale(1.1) rotate(-2deg);
+}
+.project{
+padding:18px;
+margin-top:15px;
+border-left:4px solid #00ffff;
+background:rgba(255,255,255,.03);
+border-radius:10px;
+}
+footer{text-align:center;padding:40px;color:#aaa}
+@media(max-width:768px){
+.hero h1{font-size:2.5rem}
+nav a{margin:0 8px}
+}
+</style>
+</head>
+<body>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+<section class="hero">
+<div class="avatar">🚀</div>
+<h1>Hamza Salman</h1>
+<p class="subtitle">Crafting APIs, Architectures and Intelligent Systems</p>
+<p>.NET Developer • Backend Engineer • Future AI Engineer</p>
+</section>
+
+<section id="about" class="card">
+<h2>🌌 About Me</h2>
+<p>I enjoy transforming ideas into scalable software systems. My world revolves around APIs, databases, distributed systems and exploring the future of AI engineering.</p>
+</section>
+
+<section id="skills" class="card">
+<h2>⚡ Skills Arsenal</h2>
+<div class="skills">
+<span class="skill">C#</span>
+<span class="skill">ASP.NET Core</span>
+<span class="skill">Minimal APIs</span>
+<span class="skill">SQL Server</span>
+<span class="skill">Redis</span>
+<span class="skill">Docker</span>
+<span class="skill">Dapper</span>
+<span class="skill">Microservices</span>
+<span class="skill">System Design</span>
+<span class="skill">AI Engineering</span>
+</div>
+</section>
+
+<section id="projects" class="card">
+<h2>🛠 Featured Missions</h2>
+<div class="project"><h3>🎫 Ticket Intelligence Platform</h3><p>Automated routing and assignment powered by business rules.</p></div>
+<div class="project"><h3>🛠 Background Services</h3><p>Created services that automate business processes and increase productivity.</p></div>
+<div class="project"><h3>📋 Claims Processing Engine</h3><p>Enterprise workflows handling complex business processes.</p></div>
+</section>
+
+<section id="contact" class="card">
+<h2>📡 Contact</h2>
+<p>📍 Karachi, Pakistan</p>
+<p>📧 hamzasalmann9@gmail.com</p>
+<p>💻 github.com/HamzaSalmann9</p>
+<p>💼 linkedin.com/in/hamza-salman-901164243</p>
+</section>
+
+<footer>
+✨ Built using Markdown → AI → HTML workflow ✨
+</footer>
+</div>
+</body>
+</html>
